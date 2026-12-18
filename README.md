@@ -24,7 +24,7 @@ The following SQL commands and concepts were explored in this project:
 7. **SELECT:** Retrieving all records from a table.
 
 ## Project File
-- `FIRST CLASS (1).sql` – Contains the SQL statements used for the exercises.
+- `[View SQL Script](FIRST%20CLASS%20%281%29.sql)` – Contains the SQL statements used for the exercises.
 
 ## Key Learning Outcomes
 Through this project, I developed foundational knowledge of SQL database management, including creating tables, defining data structures, modifying existing tables and retrieving information from databases.
